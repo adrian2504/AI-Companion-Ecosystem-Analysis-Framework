@@ -1,11 +1,19 @@
 # Environment variables
 .env
 
-# Large data files (optional - comment out if you want to include them)
-# files/*.json
+# Data files - exclude all data
+files/
+results/
+output/
+data/
 
-# Generated results (optional - comment out if you want to include them)
-# results/*.json
+# Specific data files
+*.json
+*.csv
+
+# Exclude specific large documentation
+FINAL_PROJECT_SUMMARY.md
+PRE_COMMIT_CHECKLIST.md
 
 # Python
 __pycache__/
